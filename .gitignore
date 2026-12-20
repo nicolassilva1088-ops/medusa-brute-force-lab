@@ -1,0 +1,8 @@
+# Resultados/logs gerados durante os testes (regenere no seu lab)
+docs/resultado-*.log
+docs/nmap-*.txt
+docs/enum-smb.txt
+
+# Artefatos do SO
+.DS_Store
+Thumbs.db
