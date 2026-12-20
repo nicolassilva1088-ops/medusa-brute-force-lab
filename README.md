@@ -35,7 +35,8 @@ O verdadeiro valor de um pentester não está em *quebrar* o acesso — está em
 8. [Cenário 3 — Password spraying em SMB](#-cenário-3--password-spraying-em-smb)
 9. [Wordlists utilizadas](#-wordlists-utilizadas)
 10. [Análise dos resultados](#-análise-dos-resultados)
-11. [🔒 Medidas de mitigação (a parte mais importante)](#-medidas-de-mitigação-a-parte-mais-importante)
+11. [Evidências de execução](#-evidências-de-execução)
+12. [🔒 Medidas de mitigação (a parte mais importante)](#-medidas-de-mitigação-a-parte-mais-importante)
 12. [Aprendizados e reflexões](#-aprendizados-e-reflexões)
 13. [Referências](#-referências)
 
@@ -317,6 +318,22 @@ As wordlists ficam na pasta [`wordlists/`](wordlists/). Foram criadas **manualme
 1. **Senhas fracas e previsíveis** (até iguais ao nome de usuário).
 2. **Ausência total de bloqueio** por tentativas repetidas.
 3. **Exposição de informação** (usuários enumeráveis, banners de versão, FTP em texto puro).
+
+---
+
+## 📸 Evidências de execução
+
+As ferramentas foram **executadas de verdade** (Medusa, Nmap, Hydra, enum4linux) contra serviços vulneráveis reais, gerando as evidências abaixo. Detalhes e nota de transparência sobre o ambiente em **[`docs/evidencias.md`](docs/evidencias.md)**.
+
+| Força bruta FTP (Medusa) | Login web (Hydra) |
+|---|---|
+| ![FTP](images/01-ftp-bruteforce.png) | ![Web](images/02-web-hydra.png) |
+
+| Password spraying SMB (enum4linux + Medusa) |
+|---|
+| ![SMB](images/03-smb-enum-spray.png) |
+
+> 💡 Estas imagens são uma **reprodução fiel em container Linux**. Ao rodar no seu VirtualBox (Kali + Metasploitable 2), substitua-as pelos seus próprios prints — os comandos são idênticos, só muda o IP do alvo.
 
 ---
 

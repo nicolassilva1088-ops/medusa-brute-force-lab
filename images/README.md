@@ -1,15 +1,12 @@
-# 📸 Capturas de tela
+# 📸 Capturas de tela / Evidências
 
-Coloque aqui os screenshots do seu laboratório, para servir de **evidência** no portfólio.
-Sugestão de nomes (os mesmos referenciados no README principal):
+Esta pasta contém **evidências reais de execução** das ferramentas (geradas em container Linux isolado como reprodução fiel dos ataques). Veja a explicação completa e honesta em [`../docs/evidencias.md`](../docs/evidencias.md).
 
-| Arquivo | O que capturar |
+| Arquivo | O que mostra |
 |---|---|
-| `00-nmap.png` | Saída do Nmap mostrando as portas abertas (21, 80, 139/445) |
-| `01-ftp-sucesso.png` | Medusa exibindo `ACCOUNT FOUND` no FTP |
-| `02-dvwa-sucesso.png` | Medusa/Hydra achando a senha do DVWA + login no navegador |
-| `03-enum-smb.png` | enum4linux listando os usuários do SMB |
-| `03-smb-sucesso.png` | Medusa achando credencial SMB + `smbclient` conectado |
-| `rede-virtualbox.png` | Configuração da rede host-only no VirtualBox |
+| `00-recon-nmap.png` | Nmap identificando os serviços abertos |
+| `01-ftp-bruteforce.png` | Medusa encontrando a senha do FTP (`ACCOUNT FOUND [SUCCESS]`) |
+| `02-web-hydra.png` | Hydra quebrando o login web (`admin:password`) |
+| `03-smb-enum-spray.png` | enum4linux + Medusa no password spraying SMB |
 
-> 💡 Dica: no Kali, use a tecla `PrtSc` ou a ferramenta **Flameshot** (`flameshot gui`) para capturar.
+> 💡 **Para deixar a entrega 100% autoral:** quando você rodar o laboratório no seu VirtualBox (Kali + Metasploitable 2), **substitua estas imagens pelos seus próprios prints** do VirtualBox. Os comandos são idênticos — só muda o IP do alvo. No Kali, capture com `PrtSc` ou `flameshot gui`.
